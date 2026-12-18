@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#f5f7f3">
+	<meta name="description" content="ScanInk privacy policy: documents stay on your device, and ScanInk does not collect or send your data to servers.">
+	<title>Privacy Policy | ScanInk</title>
+	<style>
+		:root {
+			color-scheme: light;
+			--paper: #f5f7f3;
+			--surface: #fff;
+			--ink: #17241f;
+			--muted: #64716b;
+			--line: #dce3dc;
+			--green: #245c45;
+			--green-pale: #e4efe7;
+			--lime: #d6ed83;
+			--coral: #e77f66;
+			--content: 1080px;
+		}
+
+		* { box-sizing: border-box; }
+
+		html { scroll-behavior: smooth; }
+
+		body {
+			margin: 0;
+			background-color: var(--paper);
+			background-image: radial-gradient(#d5ded5 0.7px, transparent 0.7px);
+			background-size: 19px 19px;
+			color: var(--ink);
+			font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+			font-size: 16px;
+			line-height: 1.65;
+			-webkit-font-smoothing: antialiased;
+		}
+
+		a { color: inherit; }
+
+		.page-shell {
+			width: min(var(--content), calc(100% - 48px));
+			margin-inline: auto;
+		}
+
+		.topbar {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			min-height: 76px;
+			border-bottom: 1px solid var(--line);
+		}
+
+		.brand {
+			display: inline-flex;
+			align-items: center;
+			gap: 11px;
+			color: var(--ink);
+			font-size: 19px;
+			font-weight: 750;
+			letter-spacing: 0;
+			text-decoration: none;
+		}
+
+		.brand-mark {
+			position: relative;
+			display: grid;
+			width: 35px;
+			height: 35px;
+			place-items: center;
+			border-radius: 10px;
+			background: var(--green);
+		}
+
+		.brand-mark::before {
+			width: 13px;
+			height: 16px;
+			border: 1.5px solid white;
+			border-radius: 2px;
+			content: "";
+		}
+
+		.brand-mark::after {
+			position: absolute;
+			width: 18px;
+			height: 2px;
+			background: var(--lime);
+			content: "";
+			transform: translateY(3px);
+		}
+
+		.topbar-label {
+			color: var(--muted);
+			font-size: 13px;
+			font-weight: 650;
+		}
+
+		.intro {
+			position: relative;
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) 170px;
+			align-items: center;
+			gap: 40px;
+			padding: 66px 0 54px;
+			border-bottom: 1px solid var(--line);
+			animation: arrive 500ms ease-out both;
+		}
+
+		.eyebrow {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			margin: 0 0 17px;
+			color: var(--green);
+			font-size: 12px;
+			font-weight: 750;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+		}
+
+		.eyebrow::before {
+			width: 8px;
+			height: 8px;
+			border-radius: 50%;
+			background: var(--coral);
+			content: "";
+		}
+
+		h1, h2, p { margin-top: 0; }
+
+		h1 {
+			max-width: 700px;
+			margin-bottom: 17px;
+			font-family: Georgia, "Times New Roman", serif;
+			font-size: clamp(42px, 6vw, 66px);
+			font-weight: 500;
+			letter-spacing: 0;
+			line-height: 1.04;
+		}
+
+		.intro-copy {
+			max-width: 630px;
+			margin-bottom: 20px;
+			color: #485750;
+			font-size: 18px;
+			line-height: 1.6;
+		}
+
+		.updated {
+			margin: 0;
+			color: var(--muted);
+			font-size: 13px;
+		}
+
+		.document-art {
+			position: relative;
+			width: 150px;
+			height: 164px;
+			justify-self: center;
+			transform: rotate(4deg);
+		}
+
+		.document-back, .document-front {
+			position: absolute;
+			width: 104px;
+			height: 132px;
+			border: 1px solid #d5ded5;
+			border-radius: 4px;
+			background: var(--surface);
+		}
+
+		.document-back {
+			top: 8px;
+			left: 34px;
+			background: var(--lime);
+			transform: rotate(12deg);
+		}
+
+		.document-front {
+			top: 16px;
+			left: 22px;
+			padding: 29px 14px 12px;
+			box-shadow: 0 12px 25px #26392d16;
+		}
+
+		.document-front::before,
+		.document-front::after {
+			display: block;
+			height: 3px;
+			margin-bottom: 9px;
+			border-radius: 2px;
+			background: #dce3dc;
+			content: "";
+		}
+
+		.document-front::before { width: 68%; background: var(--green); }
+		.document-front::after { width: 82%; box-shadow: 0 12px #dce3dc, 0 24px #dce3dc, 0 36px #dce3dc; }
+
+		.scan-beam {
+			position: absolute;
+			z-index: 1;
+			top: 75px;
+			left: 8px;
+			width: 128px;
+			height: 3px;
+			border-radius: 3px;
+			background: var(--coral);
+			box-shadow: 0 0 0 5px #e77f661b;
+			transform: rotate(-5deg);
+		}
+
+		.content-layout {
+			display: grid;
+			grid-template-columns: 220px minmax(0, 1fr);
+			align-items: start;
+			gap: 68px;
+			padding: 47px 0 80px;
+		}
+
+		.contents {
+			position: sticky;
+			top: 24px;
+			padding-top: 5px;
+		}
+
+		.contents-title {
+			margin-bottom: 13px;
+			color: var(--muted);
+			font-size: 11px;
+			font-weight: 750;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+		}
+
+		.contents ol {
+			display: grid;
+			gap: 3px;
+			margin: 0;
+			padding: 0;
+			list-style: none;
+		}
+
+		.contents a {
+			display: block;
+			padding: 7px 10px;
+			border-left: 2px solid transparent;
+			color: #56645c;
+			font-size: 13px;
+			text-decoration: none;
+		}
+
+		.contents a:hover, .contents a:focus-visible {
+			border-left-color: var(--coral);
+			color: var(--ink);
+		}
+
+		.policy { min-width: 0; }
+
+		.promise {
+			display: grid;
+			grid-template-columns: 38px minmax(0, 1fr);
+			gap: 14px;
+			margin: 0 0 34px;
+			padding: 19px 21px;
+			border: 1px solid #cbdccc;
+			border-radius: 5px;
+			background: var(--green-pale);
+		}
+
+		.promise-icon {
+			display: grid;
+			width: 34px;
+			height: 34px;
+			place-items: center;
+			border-radius: 50%;
+			background: var(--green);
+			color: white;
+			font-size: 17px;
+			font-weight: 700;
+		}
+
+		.promise p { margin: 0; }
+		.promise strong { color: #1b4a36; }
+
+		.policy-section {
+			padding: 0 0 29px;
+			margin: 0 0 29px;
+			border-bottom: 1px solid var(--line);
+			scroll-margin-top: 24px;
+			animation: arrive 500ms ease-out both;
+		}
+
+		.policy-section:nth-of-type(2) { animation-delay: 50ms; }
+		.policy-section:nth-of-type(3) { animation-delay: 100ms; }
+		.policy-section:nth-of-type(4) { animation-delay: 150ms; }
+
+		.policy-section h2 {
+			margin-bottom: 12px;
+			font-size: 20px;
+			font-weight: 700;
+			letter-spacing: 0;
+			line-height: 1.3;
+		}
+
+		.policy-section p { margin-bottom: 12px; color: #485750; }
+		.policy-section p:last-child { margin-bottom: 0; }
+
+		.permission-list {
+			display: grid;
+			grid-template-columns: 1fr;
+			margin: 18px 0 0;
+			padding: 0;
+			border-top: 1px solid var(--line);
+			list-style: none;
+		}
+
+		.permission-list li {
+			display: grid;
+			grid-template-columns: minmax(145px, 0.65fr) minmax(0, 1fr);
+			gap: 20px;
+			padding: 13px 0;
+			border-bottom: 1px solid var(--line);
+			color: #485750;
+			font-size: 14px;
+		}
+
+		.permission-list strong { color: var(--ink); }
+
+		.backup-note {
+			padding-left: 14px;
+			border-left: 3px solid var(--coral);
+		}
+
+		.contact-link {
+			color: var(--green);
+			font-weight: 700;
+			text-underline-offset: 3px;
+		}
+
+		footer {
+			padding: 22px 0 32px;
+			border-top: 1px solid var(--line);
+			color: var(--muted);
+			font-size: 12px;
+		}
+
+		@keyframes arrive {
+			from { opacity: 0; transform: translateY(8px); }
+			to { opacity: 1; transform: translateY(0); }
+		}
+
+		@media (max-width: 760px) {
+			.page-shell { width: min(100% - 36px, var(--content)); }
+			.intro { grid-template-columns: minmax(0, 1fr) 105px; gap: 12px; padding: 48px 0 38px; }
+			.document-art { transform: scale(0.74) rotate(4deg); transform-origin: center; }
+			h1 { font-size: 46px; }
+			.intro-copy { font-size: 16px; }
+			.content-layout { grid-template-columns: 1fr; gap: 24px; padding-top: 27px; }
+			.contents { position: static; padding: 0 0 18px; border-bottom: 1px solid var(--line); }
+			.contents ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+			.contents a { padding-block: 5px; }
+		}
+
+		@media (max-width: 430px) {
+			.page-shell { width: calc(100% - 30px); }
+			.topbar { min-height: 64px; }
+			.topbar-label { font-size: 11px; }
+			.intro { grid-template-columns: minmax(0, 1fr) 70px; }
+			.document-art { margin-left: -15px; transform: scale(0.58) rotate(4deg); }
+			h1 { font-size: 40px; }
+			.promise { grid-template-columns: 32px minmax(0, 1fr); gap: 10px; padding: 15px; }
+			.permission-list li { grid-template-columns: 1fr; gap: 3px; }
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			*, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+		}
+	</style>
+</head>
+<body>
+	<header class="topbar page-shell">
+		<a class="brand" href="#top" aria-label="ScanInk privacy policy home">
+			<span class="brand-mark" aria-hidden="true"></span>
+			<span>ScanInk</span>
+		</a>
+		<span class="topbar-label">Privacy, plainly stated</span>
+	</header>
+
+	<main id="top" class="page-shell">
+		<section class="intro" aria-labelledby="page-title">
+			<div>
+				<p class="eyebrow">Privacy policy</p>
+				<h1 id="page-title">Your documents stay yours.</h1>
+				<p class="intro-copy">ScanInk lets you capture or import documents, save them on your phone, and create or merge PDFs. These actions happen on your device; ScanInk does not collect your personal data or send it to our servers or third-party servers.</p>
+				<p class="updated">Last updated: December 16, 2026</p>
+			</div>
+			<div class="document-art" aria-hidden="true">
+				<span class="document-back"></span>
+				<span class="document-front"></span>
+				<span class="scan-beam"></span>
+			</div>
+		</section>
+
+		<div class="content-layout">
+			<nav class="contents" aria-label="Policy sections">
+				<p class="contents-title">On this page</p>
+				<ol>
+					<li><a href="#data">Data and storage</a></li>
+					<li><a href="#permissions">App permissions</a></li>
+					<li><a href="#sharing">Sharing documents</a></li>
+					<li><a href="#backups">Device backups</a></li>
+					<li><a href="#retention">Retention and deletion</a></li>
+					<li><a href="#children">Children's privacy</a></li>
+					<li><a href="#changes">Policy changes</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ol>
+			</nav>
+
+			<article class="policy">
+				<aside class="promise">
+					<span class="promise-icon" aria-hidden="true">✓</span>
+					<p><strong>No data collection. No server uploads.</strong><br>ScanInk processes and stores your scans locally on your phone. The app does not transmit your documents or personal information to ScanInk or to third-party servers.</p>
+				</aside>
+
+				<section class="policy-section" id="data">
+					<h2>Data and storage</h2>
+					<p>ScanInk processes documents and images you capture with the camera or choose from your device. This includes creating scans and PDFs, merging PDFs, and saving the resulting files on your phone. ScanInk does not collect personal information, create user accounts, or send your documents or app data to a server. Your files remain in storage on your device, and ScanInk does not access them from outside your phone.</p>
+					<p>The Android manifest provided for ScanInk does not request the <code>INTERNET</code> permission. The app is designed to work with your documents on-device.</p>
+				</section>
+
+				<section class="policy-section" id="permissions">
+					<h2>App permissions</h2>
+					<p>ScanInk requests access only to support scanning and working with documents. You can manage permissions in your Android settings.</p>
+					<ul class="permission-list">
+						<li><strong>Camera</strong><span>Used when you choose to capture a document with your camera. Camera access is optional and is not required to import existing images.</span></li>
+						<li><strong>Photos and images</strong><span>Used to let you select or open images for scanning. On newer Android versions, ScanInk requests access to images; on older versions it uses the applicable media-storage permission.</span></li>
+						<li><strong>Storage on older Android versions</strong><span>Read access supports opening existing files, and write access on Android 9 and earlier supports saving files where required by that version of Android.</span></li>
+					</ul>
+				</section>
+
+				<section class="policy-section" id="sharing">
+					<h2>Sharing documents</h2>
+					<p>If you choose to share or export a document, Android may pass the selected file to the app you choose. ScanInk uses Android's non-exported FileProvider to grant access to a file only as needed for that action. The receiving app's handling of the file is governed by its own privacy policy.</p>
+				</section>
+
+				<section class="policy-section" id="backups">
+					<h2>Device backups</h2>
+					<p class="backup-note">The ScanInk manifest enables Android backup. Whether app data is included in a backup depends on the app's backup rules and your device settings. If Android backs up ScanInk data, it may be stored with the backup service associated with your device account. This is controlled by Android and your backup settings, not by ScanInk's servers. Check your Android backup settings if you do not want app data included in backups.</p>
+				</section>
+
+				<section class="policy-section" id="retention">
+					<h2>Retention and deletion</h2>
+					<p>Your documents remain on your device until you delete them. You can remove individual files using ScanInk or your device's file manager. Uninstalling ScanInk removes its app data from the device, subject to any Android backup that may have been created under your backup settings.</p>
+				</section>
+
+				<section class="policy-section" id="children">
+					<h2>Children's privacy</h2>
+					<p>ScanInk does not knowingly collect personal information from children or anyone else. The app has no account or data-submission feature.</p>
+				</section>
+
+				<section class="policy-section" id="changes">
+					<h2>Policy changes</h2>
+					<p>If this policy changes, the updated version will be published on this page and its revision date will be updated. Please review this page periodically.</p>
+				</section>
+
+				<section class="policy-section" id="contact">
+					<h2>Contact</h2>
+					<p>For questions about this privacy policy, contact the ScanInk developer using the support contact provided on the ScanInk Google Play Store listing.</p>
+				</section>
+			</article>
+		</div>
+	</main>
+
+	<footer class="page-shell">ScanInk Privacy Policy · Last updated December 16, 2026</footer>
+</body>
+</html>
